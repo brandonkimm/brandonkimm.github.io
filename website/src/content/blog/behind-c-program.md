@@ -1,11 +1,20 @@
 ---
-title: "What Actually Happens When You Run a C Program?"
+title: "Hello, World! Under the Hood"
 description: "A systems-level walkthrough of how a C program is compiled, loaded, executed, and terminated."
 pubDate: 2026-11-16
 tags: ["Systems", "C", "Operating Systems"]
 ---
 
-# What Actually Happens When You Run a C Program?
+With so much code being written by AI (and with great quality), it is almost natural for new and old programmers to solely focus on the output or the application-side of a code. Not much effort is invested into the system level let alone about what is going on in the background to run a given program. In this article, we will slowly take a look at the hidden jewels that print the phrase "hello, world!".
+
+```
+#include <stdio.h>
+
+int main(void) {
+    printf("Hello, World!\n");
+    return 0;
+}
+```
 
 ## Introduction
 
